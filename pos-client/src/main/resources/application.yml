@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: pos-client
+  main:
+    web-application-type: none
+
+pos:
+  acquirer:
+    baseUrl: "https://127.0.0.1:8443"
+  terminalId: "TERM001"
+  keyVersion: 1
+  defaultCurrency: "TRY"
+  defaultPanToken: "tok_abc123"
+
+  tls:
+    keyStore: "classpath:ssl/pos-client.p12"
+    keyStorePassword: "clientpass"
+    trustStore: "classpath:ssl/pos-truststore.p12"
+    trustStorePassword: "trustpass"
+
+security:
+  hmac:
+    secret: "CHANGE_ME_DEV_SECRET_32+CHARS"
+    charset: "UTF-8"
